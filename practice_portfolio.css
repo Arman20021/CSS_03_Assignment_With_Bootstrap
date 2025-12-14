@@ -1,0 +1,82 @@
+ 
+
+.navbar-brand {
+    font-size: 30px;
+    
+   
+}
+
+ 
+.custom-nav
+{
+    font-size: 30px;
+    background-color: #1b1e1f;
+    
+}
+
+
+.custom-nav .navbar-brand,
+.custom-nav .nav-link {
+    color: white !important;
+}
+
+
+ .navbar-brand{
+    margin-left: 800px;
+    
+ }
+
+ .header
+ {
+    font-size: 80px;
+     font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+ }
+
+ .title
+ {
+     font-size: 30px;
+     font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+ }
+
+ .alllink i {
+    transition: 0.3s ease;  
+ }
+
+.alllink i:hover {
+    color: #fff;  
+    text-shadow: 0 0 10px rgb(231, 235, 9), 0 0 20px #00f, 0 0 40px #00f;
+}
+
+.education
+{
+margin-left: -30px;
+}
+
+.change-width
+{
+     height: 40px;        
+
+    width: 3px;
+    font-size: 12px;
+}
+
+.newinput
+{
+   
+ 
+    box-shadow: 0 0 100px rgba(44, 8, 225, 0.2);
+    
+}
+
+.secondbox
+{
+     box-shadow: 0 0 100px rgba(44, 8, 225, 0.2);
+}
+ 
+
